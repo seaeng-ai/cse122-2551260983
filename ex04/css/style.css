@@ -1,4 +1,3 @@
-/* Nền toàn trang: màu xám rất nhạt, chữ tiếng Việt dễ đọc */
 body {
   background: #f5f7fa;
   font-family: "Times New Roman", serif;
@@ -25,7 +24,6 @@ h1 span {
   font-size: 0.7em;
 }
 
-/* ===== ẢNH BANNER ===== */
 .anh-banner {
   width: 100%; 
   height: 280px;
@@ -40,12 +38,13 @@ h1 span {
   color: #212121;
 }
 
+.chu-dau {
   color: #c62828;
   font-size: 3rem;
   font-weight: bold;
   float: left;
   line-height: 0.85;
-  padding: 0.1rem 0.35rem 0 0; /* khoảng trống bên PHẢI chữ hoa */
+  padding: 0.1rem 0.35rem 0 0;
 }
 
 .than-bai strong {
