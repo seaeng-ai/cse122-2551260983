@@ -1,0 +1,64 @@
+/* Nền toàn trang: màu xám rất nhạt, chữ tiếng Việt dễ đọc */
+body {
+  background: #f5f7fa;
+  font-family: "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 24px 40px;
+}
+
+.trang {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #1565c0;
+  text-align: center;
+  font-size: 26px;
+  margin: 32px 0 24px;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.7em;
+}
+
+/* ===== ẢNH BANNER ===== */
+.anh-banner {
+  width: 100%; 
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 16px 0;
+  display: block;
+}
+
+.than-bai {
+  text-align: justify;
+  color: #212121;
+}
+
+  color: #c62828;
+  font-size: 3rem;
+  font-weight: bold;
+  float: left;
+  line-height: 0.85;
+  padding: 0.1rem 0.35rem 0 0; /* khoảng trống bên PHẢI chữ hoa */
+}
+
+.than-bai strong {
+  color: #000000;
+}
+
+.tieu-de-phu {
+  background: #1565c0;
+  color: #ffffff;
+  font-style: italic;
+  font-weight: normal;
+  font-size: 18px;
+  text-align: right;
+  padding: 8px 16px;
+  margin: 0 0 24px;
+}
