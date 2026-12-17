@@ -1,8 +1,35 @@
+:root {
+  --page-bg: #f8f9fa;
+  --surface-bg: #ffffff;
+  --card-img-height: 180px;
+}
+
 body {
-  background-color: #f8f9fa;
+  background-color: var(--page-bg);
+}
+
+.bg-white {
+  background-color: var(--surface-bg) !important;
 }
 
 .card-img-top {
-  height: 180px;
+  width: 100%;
+  height: var(--card-img-height);
   object-fit: cover;
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --card-img-height: 200px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #212529;
+    --surface-bg: #2b3035;
+    --bs-body-bg: #212529;
+    --bs-body-color: #dee2e6;
+    --bs-secondary-color: rgba(222, 226, 230, 0.75);
+  }
 }
