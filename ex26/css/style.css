@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light;
+}
+
+.club-card {
+  max-width: 720px;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
