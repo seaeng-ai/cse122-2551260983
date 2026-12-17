@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light dark;
+  --brand-color: #0d6efd;
+  --surface: #ffffff;
+  --text: #212529;
+  --carousel-img-height: 360px;
+  --radius: 0.5rem;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--brand-color);
+}
+
+.carousel-item img {
+  height: var(--carousel-img-height);
+  object-fit: cover;
+}
+
+.tab-content {
+  border-radius: var(--radius);
+}
+
+@media (max-width: 575px) {
+  .carousel-item img {
+    height: 220px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #212529;
+    --text: #e9ecef;
+  }
+
+  body.bg-1 {
+    background-color: #0f1113;
+  }
+
+  .tab-content {
+    background-color: var(--surface);
+    color: var(--text);
+  }
+}
