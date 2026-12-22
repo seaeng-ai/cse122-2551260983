@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In lịch theo ngày tháng năm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>In lịch tờ theo ngày – tháng – năm</h1>
+      <p class="subtitle">Chọn Ngày, Tháng, Năm rồi bấm "In lịch" để xem tờ lịch của tháng đó.</p>
+    </header>
+
+    <section class="card">
+      <form id="picker" class="picker">
+        <div class="field">
+          <label for="day">Ngày</label>
+          <select id="day"></select>
+        </div>
+        <div class="field">
+          <label for="month">Tháng</label>
+          <select id="month"></select>
+        </div>
+        <div class="field">
+          <label for="year">Năm</label>
+          <select id="year"></select>
+        </div>
+        <button type="submit" class="btn">In lịch</button>
+      </form>
+    </section>
+
+    <section id="calendar" class="calendar" aria-live="polite"></section>
+
+    <button id="printBtn" class="btn btn-secondary" type="button" hidden>In tờ lịch ra giấy</button>
+  </main>
+
+  <footer class="footer">
+    <p>Bài tập CSE122 — Ứng dụng in lịch bằng JavaScript</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
