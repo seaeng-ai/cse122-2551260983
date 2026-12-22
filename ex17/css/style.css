@@ -1,0 +1,143 @@
+:root {
+  --nen-trang: #fff7ed;
+  --mat-trang: #ffffff;
+  --vien-the: #fed7aa;
+  --vien-o: #fdba74;
+  --cam-dam: #c2410c;
+  --chu: #1f2937;
+  --chu-nho: #6b7280;
+  --do: #dc2626;
+  --nen-do: #fef2f2;
+  --xanh: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--nen-trang);
+  font-family: system-ui, sans-serif;
+  color: var(--chu);
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: var(--mat-trang);
+  border: 1px solid var(--vien-the);
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 14px 34px rgba(194, 65, 12, 0.08);
+}
+
+.the-dk h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 1.6rem;
+  color: var(--cam-dam);
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  color: var(--chu);
+  background-color: #ffffff;
+  border: 1px solid var(--vien-o);
+  border-radius: 8px;
+}
+
+input:focus {
+  outline: 2px solid var(--cam-dam);
+  outline-offset: 1px;
+}
+
+input.loi {
+  border: 2px solid #dc2626;
+  background-color: #fef2f2;
+}
+
+input.ok {
+  border: 2px solid #16a34a;
+  background-color: #ffffff;
+}
+
+.tbloi,
+.tbok {
+  min-height: 1.2em;
+  margin-top: 4px;
+  font-size: 0.85rem;
+}
+
+.tbloi {
+  color: #dc2626;
+}
+
+.tbok {
+  color: #16a34a;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 1rem;
+  color: #ffffff;
+  background-color: #c2410c;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #9a3412;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px;
+  }
+
+  .the-dk {
+    padding: 20px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #1c1917;
+    --mat-trang: #292524;
+    --vien-the: #57534e;
+    --vien-o: #44403c;
+    --chu: #f5f5f4;
+  }
+
+  input {
+    background-color: var(--mat-trang);
+  }
+
+  input.loi {
+    background-color: #450a0a;
+  }
+
+  input.ok {
+    background-color: #052e16;
+  }
+
+  .the-dk {
+    box-shadow: none;
+  }
+}
