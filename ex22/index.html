@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chuyển đổi giao diện Sáng / Tối với CSS Variables và JavaScript">
+  <title>Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="toi">
+  <div class="khung-trang">
+    <header class="thanh-tren">
+      <h1>Chế độ Sáng / Tối</h1>
+      <div class="cum-gat">
+        <span id="nhan-che-do" class="nhan-che-do">Chế độ Tối</span>
+        <label class="tong-gat">
+          <input type="checkbox" id="nut-gat" checked>
+          <span class="gat" aria-hidden="true"></span>
+        </label>
+      </div>
+    </header>
+
+    <main class="noi-dung">
+      <section class="the">
+        <h2>Biến CSS (CSS Variables)</h2>
+        <p>Bảng màu được khai báo một lần bằng biến CSS trong <code>:root</code> cho chế độ Sáng, sau đó ghi đè lại trong <code>body.toi</code> cho chế độ Tối mà không phải viết lại từng quy tắc.</p>
+      </section>
+
+      <section class="the">
+        <h2>Chuyển đổi bằng JavaScript</h2>
+        <p>Nút gạt bắt sự kiện <code>change</code> để thêm hoặc xóa lớp <code>.toi</code> trên thẻ <code>body</code>. Toàn bộ giao diện đổi màu ngay lập tức chỉ với một thao tác.</p>
+      </section>
+
+      <section class="the">
+        <h2>Chuyển màu mượt</h2>
+        <p>Mọi thành phần dùng thuộc tính <code>transition</code> để màu nền, màu chữ và viền đổi dần trong 0,4 giây, tạo cảm giác mềm mại khi bấm gạt Sáng / Tối.</p>
+      </section>
+    </main>
+
+    <footer class="chan-trang">
+      <p>Bài 22 — Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
