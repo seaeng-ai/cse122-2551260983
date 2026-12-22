@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light dark;
+  --nen-trang: #f2f4f8;
+  --chu: #212121;
+  --xanh-dam: #2e7d32;
+  --vang: #ffeb3b;
+  --xanh-la: #1b5e20;
+  --xam-xanh: #e0e6df;
+  --mat-the: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--nen-trang);
+  color: var(--chu);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.tieu-de {
+  background-color: var(--xanh-dam);
+  text-align: center;
+  padding: 18px 16px;
+}
+
+.tieu-de h1 {
+  margin: 0;
+  color: var(--vang);
+  font-size: 1.7rem;
+}
+
+.dan-nhap {
+  margin: 0;
+  padding: 14px 24px;
+  background-color: var(--xam-xanh);
+  color: var(--xanh-la);
+  font-style: italic;
+  text-align: center;
+  border-bottom: 2px solid var(--xanh-dam);
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.the {
+  background-color: var(--mat-the);
+  border: 1px solid var(--xam-xanh);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--xanh-dam);
+}
+
+.noi-dung {
+  padding: 14px 16px 18px;
+}
+
+.noi-dung h2 {
+  margin: 0 0 8px;
+  color: var(--xanh-la);
+  font-size: 1.15rem;
+}
+
+.noi-dung p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+  }
+
+  .tieu-de h1 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen-trang: #101418;
+    --chu: #e8eaed;
+    --mat-the: #1e2329;
+  }
+}
