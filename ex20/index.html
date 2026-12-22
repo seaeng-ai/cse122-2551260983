@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thử nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter và Transform">
+  <title>Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="bo-loc-svg" width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="2" result="nhieu"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </svg>
+
+  <header>
+    <h1>Ứng dụng thử nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter và Transform</h1>
+  </header>
+
+  <main>
+    <section class="khung-anh">
+      <img id="anh-hoa" src="images/hoahong.jpg" width="1800" height="1671" alt="Bông hồng đang nở trong phòng thí nghiệm hiệu ứng">
+      <p class="dac-biet">Special For You</p>
+    </section>
+
+    <section class="thanh-nut" aria-label="Thanh điều khiển hiệu ứng">
+      <button type="button" class="nut-chieu dang-bat" id="nut-gray">Gray</button>
+      <button type="button" class="nut-chieu" id="nut-xray">Xray</button>
+      <button type="button" class="nut-chieu" id="nut-invert">Invert</button>
+      <button type="button" class="nut-chieu" id="nut-fliph">FlipH</button>
+      <button type="button" class="nut-chieu" id="nut-flipv">FlipV</button>
+      <button type="button" class="nut-chieu" id="nut-glow">Glow</button>
+      <button type="button" class="nut-chieu" id="nut-shadow">Shadow</button>
+      <button type="button" class="nut-chieu" id="nut-boldshadow">BoldShadow</button>
+      <button type="button" class="nut-chieu" id="nut-opshadow">DropShadow</button>
+      <button type="button" class="nut-chieu" id="nut-blur">Blur</button>
+      <button type="button" class="nut-chieu" id="nut-wave">Wave</button>
+      <button type="button" class="nut-chieu" id="nut-mask">Mask</button>
+      <button type="button" class="nut-chieu" id="nut-alpha">Alpha</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Chim Canh Cut - 0868.600.513</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
