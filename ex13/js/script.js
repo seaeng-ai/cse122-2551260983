@@ -1,20 +1,39 @@
-const dateText = document.getElementById('dateText');
-const timeText = document.getElementById('timeText');
-
-const weekdays = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'];
-
-function pad(n) {
-  return String(n).padStart(2, '0');
+function anhChuSo(chuSo) {
+  return 'images/0' + chuSo + '.gif';
 }
 
-function updateClock() {
-  const now = new Date();
-  const dateLine = weekdays[now.getDay()] + ', ngày ' + now.getDate() + '/' + (now.getMonth() + 1) + '/' + now.getFullYear();
-  const timeLine = pad(now.getHours()) + ':' + pad(now.getMinutes()) + ':' + pad(now.getSeconds());
+function datSo(idHangChuc, idDonVi, giaTri) {
+  const hangChuc = Math.floor(giaTri / 10);
+  const donVi = giaTri % 10;
 
-  dateText.textContent = dateLine;
-  timeText.textContent = timeLine;
+  document.getElementById(idHangChuc).src = anhChuSo(hangChuc);
+  document.getElementById(idDonVi).src = anhChuSo(donVi);
 }
 
-updateClock();
-setInterval(updateClock, 1000);
+function chaoTheoGio(gio) {
+  if (gio < 12) {
+    return 'Chào buổi sáng';
+  }
+
+  if (gio < 18) {
+    return 'Chào buổi chiều';
+  }
+
+  return 'Chào buổi tối';
+}
+
+function capNhat() {
+  const bayGio = new Date();
+  const gio = bayGio.getHours();
+  const phut = bayGio.getMinutes();
+  const giay = bayGio.getSeconds();
+
+  datSo('g-hang-chuc', 'g-don-vi', gio);
+  datSo('p-hang-chuc', 'p-don-vi', phut);
+  datSo('s-hang-chuc', 's-don-vi', giay);
+
+  document.getElementById('loi-chao').textContent = chaoTheoGio(gio);
+}
+
+capNhat();
+setInterval(capNhat, 1000);
