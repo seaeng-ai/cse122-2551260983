@@ -1,0 +1,193 @@
+:root {
+  --nen: #f1f3f8;
+  --chu: #1c2430;
+  --chu-phu: #5a6472;
+  --the: #ffffff;
+  --vien: #e0e4ec;
+  --tim-chinh: #4f46e5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--nen);
+  color: var(--chu);
+  min-height: 100vh;
+  padding: 34px 16px 40px;
+}
+
+.dau-trang {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dau-trang h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.dau-trang p {
+  color: var(--chu-phu);
+}
+
+.bang-gia {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1020px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--the);
+  border: 2px solid var(--vien);
+  border-radius: 14px;
+  padding: 26px 22px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.plan h2 {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+.plan .gia {
+  font-size: 2.2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 6px;
+}
+
+.plan .mo-ta {
+  color: var(--chu-phu);
+  font-size: 0.92rem;
+  margin-bottom: 18px;
+}
+
+.tinh-nang {
+  list-style: none;
+  flex: 1;
+  margin-bottom: 22px;
+}
+
+.tinh-nang li {
+  padding: 9px 0 9px 26px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='%234f46e5' d='M6.5 11.1 3.2 7.8l1.1-1.1 2.2 2.2 5.2-5.2 1.1 1.1z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left center;
+  border-bottom: 1px dashed var(--vien);
+}
+
+.tinh-nang li:last-child {
+  border-bottom: none;
+}
+
+.nut-cta {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: var(--tim-chinh);
+  border: 2px solid var(--tim-chinh);
+  border-radius: 999px;
+  padding: 11px 16px;
+  font-weight: 600;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+.nut-cta:hover {
+  background-color: var(--tim-chinh);
+  color: #ffffff;
+}
+
+.nut-cta:active {
+  transform: scale(0.97);
+}
+
+.nut-cta:focus-visible {
+  outline: 3px solid #93a5ff;
+  outline-offset: 2px;
+}
+
+.plan.hot {
+  border-color: var(--tim-chinh);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.22);
+  transform: translateY(-10px);
+}
+
+.plan.hot .gia {
+  color: var(--tim-chinh);
+}
+
+.plan.hot .nut-cta {
+  background-color: var(--tim-chinh);
+  color: #ffffff;
+}
+
+.plan.hot .nut-cta:hover {
+  background-color: #3b35c2;
+  border-color: #3b35c2;
+}
+
+.nhan-hot {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--tim-chinh);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.chan-trang {
+  margin-top: 34px;
+  text-align: center;
+  color: var(--chu-phu);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 960px) {
+  .bang-gia {
+    grid-template-columns: 1fr;
+    max-width: 460px;
+  }
+
+  .plan.hot {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan {
+    transition: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #13161b;
+    --chu: #e8edf3;
+    --chu-phu: #9fabb8;
+    --the: #1d2229;
+    --vien: #333b46;
+    --tim-chinh: #7a76ff;
+  }
+
+  .plan.hot {
+    box-shadow: 0 18px 40px rgba(122, 118, 255, 0.28);
+  }
+}
