@@ -1,0 +1,102 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --accent: #0ea5e9;
+  --glow: rgba(14, 165, 233, 0.25);
+  --radius: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: min(720px, 92%);
+  margin: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  text-align: center;
+  color: var(--accent);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 0;
+}
+
+code {
+  background: var(--surface);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 0.35rem;
+  padding: 0.1rem 0.35rem;
+}
+
+.clock {
+  background: var(--surface);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px var(--glow);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.date-text {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+}
+
+.time-text {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: clamp(2.75rem, 12vw, 5rem);
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+}
+
+.footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .clock {
+    padding: 1.75rem 1rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --glow: rgba(56, 189, 248, 0.15);
+    --border: #334155;
+  }
+}
