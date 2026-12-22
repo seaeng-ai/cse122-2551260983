@@ -3,43 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>In lịch theo ngày tháng năm</title>
+  <title>In lịch tờ theo ngày tháng năm</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main class="container">
-    <header>
-      <h1>In lịch tờ theo ngày – tháng – năm</h1>
-      <p class="subtitle">Chọn Ngày, Tháng, Năm rồi bấm "In lịch" để xem tờ lịch của tháng đó.</p>
-    </header>
+  <main class="khung-bai">
+    <h1>In lịch tờ theo ngày – tháng – năm</h1>
 
-    <section class="card">
-      <form id="picker" class="picker">
-        <div class="field">
-          <label for="day">Ngày</label>
-          <select id="day"></select>
-        </div>
-        <div class="field">
-          <label for="month">Tháng</label>
-          <select id="month"></select>
-        </div>
-        <div class="field">
-          <label for="year">Năm</label>
-          <select id="year"></select>
-        </div>
-        <button type="submit" class="btn">In lịch</button>
-      </form>
-    </section>
+    <div class="to-lich" id="ket-qua">
+      <div class="nam" id="hien-nam">2026</div>
+      <div class="thang" id="hien-thang">Tháng 12</div>
+      <div class="ngay" id="hien-ngay">24</div>
+      <div class="thu" id="hien-thu">Thứ hai</div>
+    </div>
 
-    <section id="calendar" class="calendar" aria-live="polite"></section>
+    <p class="chao" id="loi-chao">Chào buổi sáng!</p>
 
-    <button id="printBtn" class="btn btn-secondary" type="button" hidden>In tờ lịch ra giấy</button>
+    <form id="form-lich">
+      <label for="o-ngay">Ngày</label>
+      <input type="number" id="o-ngay" min="1" max="31" required>
+
+      <label for="o-thang">Tháng</label>
+      <input type="number" id="o-thang" min="1" max="12" required>
+
+      <label for="o-nam">Năm</label>
+      <input type="number" id="o-nam" min="1900" max="2100" required>
+
+      <button type="submit">In lịch</button>
+    </form>
   </main>
 
-  <footer class="footer">
-    <p>Bài tập CSE122 — Ứng dụng in lịch bằng JavaScript</p>
-  </footer>
-
-  <script src="js/script.js" defer></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
