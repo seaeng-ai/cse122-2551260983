@@ -1,0 +1,127 @@
+:root {
+  --nen: #eef2f5;
+  --chu: #1c2226;
+  --nen-khung: #1c2226;
+  --xanh-nut: #0d6efd;
+  --nut-nghi: #2a3238;
+  --chu-nut: #e8eef2;
+  --vang-1: #f9d423;
+  --vang-2: #ffb347;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--nen);
+  color: var(--chu);
+  min-height: 100vh;
+  padding: 28px 16px 40px;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+
+.khung-anh {
+  background-color: var(--nen-khung);
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 420px;
+  width: 100%;
+}
+
+.khung-anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  filter: grayscale(1);
+  transition: filter 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease, opacity 0.35s ease;
+}
+
+.dac-biet {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 1.7rem;
+  font-style: italic;
+  font-weight: 700;
+  background: linear-gradient(100deg, var(--vang-1), #fff2a8, var(--vang-2), var(--vang-1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 640px;
+}
+
+.nut-chieu {
+  padding: 9px 16px;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--nut-nghi);
+  color: var(--chu-nut);
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+.nut-chieu:hover {
+  transform: translateY(-2px);
+}
+
+.nut-chieu.dang-bat {
+  background-color: var(--xanh-nut);
+  color: #ffffff;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  header h1 {
+    font-size: 1.2rem;
+  }
+
+  .dac-biet {
+    font-size: 1.4rem;
+  }
+
+  .nut-chieu {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #12181d;
+    --chu: #e8eef2;
+  }
+
+  footer {
+    color: #9aa7b1;
+  }
+}
