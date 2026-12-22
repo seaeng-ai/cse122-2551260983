@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký tài khoản (Form Validation)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="the-dk" id="form-dk" novalidate>
+    <h1>Đăng ký tài khoản</h1>
+
+    <label for="ho-ten">Họ và tên</label>
+    <input type="text" id="ho-ten" placeholder="Nhập họ và tên" autocomplete="off">
+    <div class="tbloi" id="loi-ho-ten"></div>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Nhập email" autocomplete="off">
+    <div class="tbloi" id="loi-email"></div>
+
+    <label for="mat-khau">Mật khẩu</label>
+    <input type="password" id="mat-khau" placeholder="Nhập mật khẩu">
+    <div class="tbloi" id="loi-mat-khau"></div>
+
+    <label for="xac-nhan">Xác nhận mật khẩu</label>
+    <input type="password" id="xac-nhan" placeholder="Nhập lại mật khẩu">
+    <div class="tbloi" id="loi-xac-nhan"></div>
+
+    <button type="submit">Đăng ký</button>
+  </form>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
