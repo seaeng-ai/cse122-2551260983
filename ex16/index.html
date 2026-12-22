@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh sách việc cần làm (To-do List)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <article class="ung-dung">
+    <header>
+      <h1>📝 Danh sách việc cần làm</h1>
+    </header>
+
+    <form class="thanh-nhap" id="thanh-nhap">
+      <input type="text" id="ten-viec-moi" placeholder="Nhập tên công việc mới..." autocomplete="off">
+      <button type="submit" class="nut-them">Thêm</button>
+    </form>
+
+    <ul class="danh-sach" id="danh-sach">
+      <li class="done">
+        <span class="o-kiem"></span>
+        <span class="ten-viec">Học HTML cơ bản</span>
+        <button class="nut-xoa" type="button">Xóa</button>
+      </li>
+      <li>
+        <span class="o-kiem"></span>
+        <span class="ten-viec">Làm bài tập CSS</span>
+        <button class="nut-xoa" type="button">Xóa</button>
+      </li>
+      <li>
+        <span class="o-kiem"></span>
+        <span class="ten-viec">Ôn tập JavaScript</span>
+        <button class="nut-xoa" type="button">Xóa</button>
+      </li>
+    </ul>
+
+    <p class="chan-trang">Còn <span id="so-viec">2</span> việc chưa hoàn thành</p>
+  </article>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
