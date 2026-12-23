@@ -24,6 +24,13 @@
   border-radius: var(--radius);
 }
 
+.chan-trang-ex {
+  margin: 2.5rem 0 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--text) 60%, transparent);
+}
+
 @media (max-width: 575px) {
   .carousel-item img {
     height: 220px;
