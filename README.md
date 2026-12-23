@@ -23,6 +23,7 @@ Các bài tập tiêu biểu:
 - `ex26`: Form đăng ký Câu lạc bộ Lập trình Web với Bootstrap 6.0.0-alpha.2 (Card, `.form-field`, radio/checkbox, nút `.btn-solid`, thông báo `.alert`).
 - `ex27`: Trang "Danh lam thắng cảnh" với Card, Dialog và Accordion (Bootstrap 6.0.0-alpha.2).
 - `ex28`: Trang "Khám phá điểm đến" với Carousel trình chiếu ảnh (tự chạy, nút điều hướng, chỉ báo, chú thích) và Tabs (Bootstrap 6.0.0-alpha.2, hỗ trợ dark mode).
+- `ex29`: Bảng kết quả học tập với Table, Badge và Pagination (Bootstrap 6.0.0-alpha.2).
 
 ## Cấu trúc thư mục
 
@@ -53,6 +54,10 @@ cse122-2551260983/
 │       ├── 1-vinh-ha-long.jpg
 │       ├── 2-son-doong.jpg
 │       └── 3-thac-ban-gioc.jpg
+├── ex29/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/preview.png
 ├── screenshots/
 │   ├── ex26.png
 │   ├── ex27.png
@@ -72,6 +77,7 @@ start ex20/index.html
 start ex26/index.html
 start ex27/index.html
 start ex28/index.html
+start ex29/index.html
 ```
 
 Hoặc chạy máy chủ tĩnh tại thư mục gốc repository:
@@ -80,7 +86,7 @@ Hoặc chạy máy chủ tĩnh tại thư mục gốc repository:
 python -m http.server 8000
 ```
 
-Sau đó truy cập `http://localhost:8000/exNN/` (NN = 12 ... 28).
+Sau đó truy cập `http://localhost:8000/exNN/` (NN = 12 ... 29).
 
 - **ex12**: chọn Ngày, Tháng, Năm rồi bấm **In lịch** để hiển thị lịch tháng (Chủ nhật màu đỏ, hôm nay được tô nền).
 - **ex13**: đồng hồ số giờ : phút : giây chạy theo thời gian thực của máy.
@@ -98,6 +104,7 @@ Sau đó truy cập `http://localhost:8000/exNN/` (NN = 12 ... 28).
 - **ex26**: nhập Họ và tên, Mã sinh viên, Email, chọn Lớp, chọn Kỹ năng yêu thích, nhập Mục tiêu tham gia, giữ tick cam kết rồi bấm **Đăng ký ngay** để xem thông báo "Đăng ký thành công: ...". Bấm **Nhập lại** để xóa form và ẩn thông báo.
 - **ex27**: bấm **Chi tiết** trên mỗi thẻ để mở hộp thoại lịch trình và giá vé (đóng bằng nút **Đóng**, nút X hoặc phím Esc). Bấm tiêu đề trong khối Câu hỏi thường gặp để mở/đóng nội dung; mở mục này thì mục kia tự động đóng.
 - **ex28**: carousel tự trình chiếu 3 ảnh (Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc) sau mỗi 5 giây; có thể bấm mũi tên trái/phải hoặc chấm chỉ báo để chuyển ảnh, di chuột vào carousel để tạm dừng. Bấm các tab **Giới thiệu**, **Lịch trình**, **Chi phí** để xem nội dung tương ứng. Trang tự chuyển giao diện tối khi hệ điều hành đang dùng dark mode.
+- **ex29**: bảng kết quả học tập có sọc kẻ, tô đậm dòng khi rê chuột, huy hiệu trạng thái Đạt / Thi lại và thanh phân trang Trước / 1 / 2 / 3 / Sau.
 
 ## Tác giả
 
