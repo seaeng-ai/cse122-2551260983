@@ -7,11 +7,15 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <header class="dau-trang">
+    <h1>Máy tính bỏ túi</h1>
+  </header>
+
   <main class="may-tinh">
-    <div class="man-hinh">
+    <section class="man-hinh" aria-label="Màn hình máy tính">
       <div class="phep-tinh" id="phep-tinh"></div>
-      <div class="ket-qua" id="ket-qua">0</div>
-    </div>
+      <div class="ket-qua" id="ket-qua" aria-live="polite">0</div>
+    </section>
 
     <div class="ban-phim">
       <button class="nut nut-xoa" data-ky-tu="C" type="button">C</button>
@@ -37,9 +41,13 @@
       <button class="nut nut-so nut-rong" data-ky-tu="0" type="button">0</button>
       <button class="nut nut-so" data-ky-tu="." type="button">.</button>
       <button class="nut nut-bang" data-ky-tu="=" type="button">=</button>
-    </div>
+    </section>
   </main>
 
-  <script src="js/script.js"></script>
+  <footer class="chan-trang">
+    <p>Bài tập 15 — CSE122 · Máy tính bỏ túi JavaScript</p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
 </body>
 </html>

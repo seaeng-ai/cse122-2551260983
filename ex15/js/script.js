@@ -1,11 +1,11 @@
 const phepTinh = document.getElementById('phep-tinh');
 const ketQua = document.getElementById('ket-qua');
 
-function themVaoBieuThuc(chuoi) {
+const themVaoBieuThuc = (chuoi) => {
   phepTinh.textContent += chuoi;
-}
+};
 
-function themNgoac() {
+const themNgoac = () => {
   const bieuThuc = phepTinh.textContent;
   let mo = 0;
   let dong = 0;
@@ -21,9 +21,9 @@ function themNgoac() {
   }
 
   themVaoBieuThuc(mo > dong ? ')' : '(');
-}
+};
 
-function tachToken(chuoi) {
+const tachToken = (chuoi) => {
   const tokens = [];
   let i = 0;
 
@@ -61,9 +61,9 @@ function tachToken(chuoi) {
   }
 
   return tokens;
-}
+};
 
-function tinhGiaTri(chuoi) {
+const tinhGiaTri = (chuoi) => {
   const tokens = tachToken(chuoi);
 
   if (tokens.length === 0) {
@@ -72,11 +72,9 @@ function tinhGiaTri(chuoi) {
 
   let viTri = 0;
 
-  function docToken() {
-    return tokens[viTri];
-  }
+  const docToken = () => tokens[viTri];
 
-  function tinhTong() {
+  const tinhTong = () => {
     let giaTri = tinhTich();
 
     while (docToken() && (docToken().kyTu === '+' || docToken().kyTu === '−' || docToken().kyTu === '-')) {
@@ -87,9 +85,9 @@ function tinhGiaTri(chuoi) {
     }
 
     return giaTri;
-  }
+  };
 
-  function tinhTich() {
+  const tinhTich = () => {
     let giaTri = tinhSo();
 
     while (docToken() && (docToken().kyTu === '×' || docToken().kyTu === '÷' || docToken().kyTu === '%')) {
@@ -113,9 +111,9 @@ function tinhGiaTri(chuoi) {
     }
 
     return giaTri;
-  }
+  };
 
-  function tinhSo() {
+  const tinhSo = () => {
     const token = docToken();
 
     if (!token) {
@@ -145,7 +143,7 @@ function tinhGiaTri(chuoi) {
     }
 
     throw new Error('Biểu thức không hợp lệ');
-  }
+  };
 
   const giaTriCuoi = tinhTong();
 
@@ -154,17 +152,17 @@ function tinhGiaTri(chuoi) {
   }
 
   return giaTriCuoi;
-}
+};
 
-function lamTron(giaTri) {
+const lamTron = (giaTri) => {
   if (!isFinite(giaTri)) {
     throw new Error('Kết quả không hợp lệ');
   }
 
   return Math.round(giaTri * 1e10) / 1e10;
-}
+};
 
-function tinhKetQua() {
+const tinhKetQua = () => {
   const bieuThuc = phepTinh.textContent;
 
   if (bieuThuc === '') {
@@ -176,9 +174,9 @@ function tinhKetQua() {
   } catch (loi) {
     ketQua.textContent = 'Lỗi';
   }
-}
+};
 
-function xuLyPhim(kyTu) {
+const xuLyPhim = (kyTu) => {
   if (kyTu === 'C') {
     phepTinh.textContent = '';
     ketQua.textContent = '0';
@@ -196,10 +194,10 @@ function xuLyPhim(kyTu) {
   }
 
   themVaoBieuThuc(kyTu);
-}
+};
 
-document.querySelectorAll('.nut').forEach(function (nut) {
-  nut.addEventListener('click', function () {
+document.querySelectorAll('.nut').forEach((nut) => {
+  nut.addEventListener('click', () => {
     xuLyPhim(nut.dataset.kyTu);
   });
 });

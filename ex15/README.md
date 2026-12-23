@@ -19,4 +19,10 @@ Trang mô phỏng một máy tính bỏ túi hoạt động thực thụ: màn h
 
 Mở trực tiếp `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
 
+## Tác giả / Liên hệ
+
+- Họ tên: Nguyễn Đắc Hải Anh
+- MSSV: 2551260983
+- Email: 2551260983@e.tlu.edu.vn
+
 ![Giao diện bài 15](images/preview.png)
