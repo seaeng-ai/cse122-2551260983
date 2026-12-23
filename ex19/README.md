@@ -22,6 +22,12 @@ ex19/
 
 Mở `index.html` bằng trình duyệt.
 
+## Tác giả / Liên hệ
+
+- Họ tên: Nguyễn Đắc Hải Anh
+- MSSV: 2551260983
+- Email: 2551260983@e.tlu.edu.vn
+
 ## Giao diện
 
 ![Giao diện bài 19](images/preview.png)

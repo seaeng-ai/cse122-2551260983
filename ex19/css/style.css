@@ -61,6 +61,14 @@ body {
   margin-bottom: 0;
 }
 
+.chan-trang {
+  max-width: 860px;
+  margin: 24px auto 8px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--chu) 60%, transparent);
+}
+
 @media (max-width: 700px) {
   .trang {
     grid-template-columns: 1fr;
