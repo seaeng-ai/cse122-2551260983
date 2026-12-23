@@ -127,3 +127,7 @@ Sau đó truy cập `http://localhost:8000/exNN/` (NN = 12 ... 30).
 ![Bài 27 - Danh lam thắng cảnh](screenshots/ex27.png)
 
 ![Bài 28 - Khám phá điểm đến](screenshots/ex28.png)
+
+![Bài 29 - Bảng dữ liệu sinh viên & Phân trang](screenshots/ex29.png)
+
+![Bài 30 - Bảng điều khiển quản trị Admin Dashboard](screenshots/ex30.png)
