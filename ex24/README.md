@@ -26,3 +26,9 @@ ex24/
 ## Cách chạy
 
 Mở `index.html` bằng trình duyệt để xem bảng giá; thu nhỏ cửa sổ dưới 960px để xem bố cục 1 cột.
+
+## Tác giả / Liên hệ
+
+- Họ tên: Nguyễn Đắc Hải Anh
+- MSSV: 2551260983
+- Email: 2551260983@e.tlu.edu.vn
