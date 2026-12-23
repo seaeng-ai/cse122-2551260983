@@ -1,0 +1,44 @@
+:root {
+  --rong-sidebar: 230px;
+  --bong-the: 0 0.75rem 1.5rem rgb(13 110 253 / 8%);
+}
+
+.sidebar {
+  width: var(--rong-sidebar);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  flex-shrink: 0;
+  background-color: #212529;
+}
+
+.sidebar .nav-link {
+  color: var(--bs-fg-white);
+}
+
+.sidebar .nav-link:hover {
+  color: var(--bs-fg-white);
+  background-color: rgb(255 255 255 / 10%);
+}
+
+.card {
+  box-shadow: var(--bong-the);
+}
+
+.progress {
+  height: 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .card {
+    box-shadow: 0 0.75rem 1.5rem rgb(0 0 0 / 35%);
+  }
+}
