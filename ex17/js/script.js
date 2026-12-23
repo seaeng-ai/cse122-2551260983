@@ -8,7 +8,7 @@ const cacTruong = [
   {
     input: oHoTen,
     thongBao: document.getElementById('loi-ho-ten'),
-    kiemTra: function (giaTri) {
+    kiemTra: (giaTri) => {
       if (giaTri.trim() === '') return 'Họ và tên không được để trống';
       if (giaTri.trim().length < 2) return 'Họ và tên phải có ít nhất 2 ký tự';
       return '';
@@ -17,7 +17,7 @@ const cacTruong = [
   {
     input: oEmail,
     thongBao: document.getElementById('loi-email'),
-    kiemTra: function (giaTri) {
+    kiemTra: (giaTri) => {
       const mauEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (giaTri.trim() === '') return 'Email không được để trống';
       if (!mauEmail.test(giaTri.trim())) return 'Email không đúng định dạng (ví dụ: an.nv@tlu.edu.vn)';
@@ -27,7 +27,7 @@ const cacTruong = [
   {
     input: oMatKhau,
     thongBao: document.getElementById('loi-mat-khau'),
-    kiemTra: function (giaTri) {
+    kiemTra: (giaTri) => {
       if (giaTri === '') return 'Mật khẩu không được để trống';
       if (giaTri.length < 6) return 'Mật khẩu phải có ít nhất 6 ký tự';
       return '';
@@ -36,7 +36,7 @@ const cacTruong = [
   {
     input: oXacNhan,
     thongBao: document.getElementById('loi-xac-nhan'),
-    kiemTra: function (giaTri) {
+    kiemTra: (giaTri) => {
       if (giaTri === '') return 'Xác nhận mật khẩu không được để trống';
       if (giaTri !== oMatKhau.value) return 'Xác nhận mật khẩu không khớp với mật khẩu';
       return '';
@@ -44,7 +44,7 @@ const cacTruong = [
   }
 ];
 
-function capNhatTruong(dinhNghia) {
+const capNhatTruong = (dinhNghia) => {
   const loi = dinhNghia.kiemTra(dinhNghia.input.value);
 
   if (loi !== '') {
@@ -60,18 +60,18 @@ function capNhatTruong(dinhNghia) {
   }
 
   return loi === '';
-}
+};
 
-cacTruong.forEach(function (dinhNghia) {
-  dinhNghia.input.addEventListener('input', function () {
+cacTruong.forEach((dinhNghia) => {
+  dinhNghia.input.addEventListener('input', () => {
     capNhatTruong(dinhNghia);
   });
 });
 
-form.addEventListener('submit', function (suKien) {
+form.addEventListener('submit', (suKien) => {
   let tatCaHopLe = true;
 
-  cacTruong.forEach(function (dinhNghia) {
+  cacTruong.forEach((dinhNghia) => {
     if (!capNhatTruong(dinhNghia)) {
       tatCaHopLe = false;
     }
