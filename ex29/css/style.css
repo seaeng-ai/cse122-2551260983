@@ -1,0 +1,58 @@
+:root {
+  --bong-the: 0 0.75rem 1.5rem rgb(13 110 253 / 8%);
+}
+
+body {
+  min-height: 100vh;
+}
+
+.card {
+  box-shadow: var(--bong-the);
+  overflow: hidden;
+}
+
+.card-header {
+  row-gap: 0;
+}
+
+.table thead th {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.table tbody th {
+  font-variant-numeric: tabular-nums;
+}
+
+.badge {
+  min-width: 4.5rem;
+}
+
+.pagination {
+  --bs-pagination-border-radius: 999px;
+  gap: 0.35rem;
+}
+
+.pagination .page-link {
+  min-width: 2.75rem;
+  border-radius: var(--bs-pagination-border-radius);
+}
+
+@media (max-width: 575.98px) {
+  .card-header {
+    gap: 0.75rem;
+  }
+
+  .card-header,
+  .card-body {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .card {
+    box-shadow: 0 0.75rem 1.5rem rgb(0 0 0 / 35%);
+  }
+}
