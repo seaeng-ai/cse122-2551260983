@@ -29,6 +29,12 @@
   height: 0.5rem;
 }
 
+.chan-trang-ex {
+  text-align: center;
+  font-size: 0.9rem;
+  color: color-mix(in srgb, currentColor 60%, transparent);
+}
+
 @media (max-width: 767.98px) {
   .sidebar {
     position: static;
