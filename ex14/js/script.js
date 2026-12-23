@@ -51,7 +51,7 @@ const danhSachKyQuan = [
 
 const luoi = document.getElementById('luoi-ky-quan');
 
-danhSachKyQuan.forEach(function (kyQuan) {
+danhSachKyQuan.forEach((kyQuan) => {
   const the = document.createElement('article');
   the.className = 'the';
 

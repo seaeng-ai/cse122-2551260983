@@ -43,6 +43,15 @@ body {
   border-bottom: 2px solid var(--xanh-dam);
 }
 
+.chan-trang {
+  margin-top: 24px;
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--xanh-la);
+  border-top: 2px solid var(--xanh-dam);
+}
+
 .luoi-ky-quan {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

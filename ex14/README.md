@@ -19,4 +19,10 @@ Trang giới thiệu 6 kỳ quan thiên nhiên tiêu biểu của Việt Nam. Ph
 
 Mở trực tiếp `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
 
+## Tác giả / Liên hệ
+
+- Họ tên: Nguyễn Đắc Hải Anh
+- MSSV: 2551260983
+- Email: 2551260983@e.tlu.edu.vn
+
 ![Giao diện bài 14](images/preview.png)
