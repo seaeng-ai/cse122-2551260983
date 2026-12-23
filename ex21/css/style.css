@@ -170,6 +170,15 @@ body {
   height: auto;
 }
 
+.chan-trang {
+  max-width: 1100px;
+  margin: 0 auto 16px;
+  padding: 0 10px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--chu-den) 60%, transparent);
+}
+
 @media (max-width: 700px) {
   .cua-thong-tin {
     grid-template-areas:
