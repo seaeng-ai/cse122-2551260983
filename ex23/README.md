@@ -33,3 +33,9 @@ ex23/
 ## Cách chạy
 
 Mở `index.html` bằng trình duyệt, rê chuột lên từng ảnh để xem hiệu ứng phóng to.
+
+## Tác giả / Liên hệ
+
+- Họ tên: Nguyễn Đắc Hải Anh
+- MSSV: 2551260983
+- Email: 2551260983@e.tlu.edu.vn
