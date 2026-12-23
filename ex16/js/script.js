@@ -3,20 +3,20 @@ const oNhap = document.getElementById('ten-viec-moi');
 const danhSach = document.getElementById('danh-sach');
 const soViec = document.getElementById('so-viec');
 
-function capNhatDem() {
+const capNhatDem = () => {
   const chuaXong = danhSach.querySelectorAll('li:not(.done)').length;
   soViec.textContent = String(chuaXong);
-}
+};
 
-function ganSuKienChoDong(dongViec) {
+const ganSuKienChoDong = (dongViec) => {
   const nutXoa = dongViec.querySelector('.nut-xoa');
 
-  nutXoa.addEventListener('click', function () {
+  nutXoa.addEventListener('click', () => {
     dongViec.remove();
     capNhatDem();
   });
 
-  dongViec.addEventListener('click', function (suKien) {
+  dongViec.addEventListener('click', (suKien) => {
     if (suKien.target === nutXoa) {
       return;
     }
@@ -24,9 +24,9 @@ function ganSuKienChoDong(dongViec) {
     dongViec.classList.toggle('done');
     capNhatDem();
   });
-}
+};
 
-function themViec(tenViec) {
+const themViec = (tenViec) => {
   const dongViec = document.createElement('li');
 
   const oKiem = document.createElement('span');
@@ -48,9 +48,9 @@ function themViec(tenViec) {
 
   ganSuKienChoDong(dongViec);
   capNhatDem();
-}
+};
 
-form.addEventListener('submit', function (suKien) {
+form.addEventListener('submit', (suKien) => {
   suKien.preventDefault();
 
   const tenViec = oNhap.value.trim();
