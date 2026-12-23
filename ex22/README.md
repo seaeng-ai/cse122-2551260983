@@ -27,3 +27,9 @@ ex22/
 ## Cách chạy
 
 Mở `index.html` bằng trình duyệt, bấm nút gạt ở góc trên bên phải để chuyển qua lại giữa chế độ Sáng và Tối.
+
+## Tác giả / Liên hệ
+
+- Họ tên: Nguyễn Đắc Hải Anh
+- MSSV: 2551260983
+- Email: 2551260983@e.tlu.edu.vn
