@@ -17,7 +17,7 @@ const cacHieuUng = {
   "nut-alpha": { opacity: "0.4" }
 };
 
-function apDungHieuUng(nut) {
+const apDungHieuUng = (nut) => {
   anhHoa.style.filter = "";
   anhHoa.style.transform = "";
   anhHoa.style.boxShadow = "";
@@ -34,11 +34,11 @@ function apDungHieuUng(nut) {
     anhHoa.style.mask = hieuUng.mask;
     anhHoa.style.webkitMask = hieuUng.mask;
   }
-}
+};
 
-cacNut.forEach(function (nut) {
-  nut.addEventListener("click", function () {
-    cacNut.forEach(function (nutKhac) {
+cacNut.forEach((nut) => {
+  nut.addEventListener("click", () => {
+    cacNut.forEach((nutKhac) => {
       nutKhac.classList.remove("dang-bat");
     });
     nut.classList.add("dang-bat");
