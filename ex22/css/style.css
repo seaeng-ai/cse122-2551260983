@@ -1,19 +1,17 @@
 :root {
-  --nen: #f4f6fa;
-  --the: #ffffff;
-  --chu: #1f2430;
-  --chu-phu: #5a6272;
-  --xanh: #0d6efd;
-  --vien: #e3e7ee;
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
 }
 
 body.toi {
-  --nen: #17181f;
-  --the: #232530;
-  --chu: #eef1f6;
-  --chu-phu: #a9b2c2;
-  --xanh: #3694ff;
-  --vien: #343845;
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
 }
 
 * {
@@ -27,86 +25,63 @@ body {
   background-color: var(--nen);
   color: var(--chu);
   min-height: 100vh;
-  transition: background-color 0.4s ease, color 0.4s ease;
+  display: flex;
+  justify-content: center;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 .khung-trang {
+  width: 100%;
   max-width: 860px;
-  margin: 0 auto;
   padding: 24px 16px 40px;
 }
 
-.thanh-tren {
+.thanh-dau {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
-  margin-bottom: 28px;
   padding-bottom: 18px;
+  margin-bottom: 28px;
   border-bottom: 2px solid var(--vien);
+  transition: border-color 0.3s ease;
 }
 
-.thanh-tren h1 {
+.thanh-dau h1 {
   font-size: 1.6rem;
 }
 
-.cum-gat {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.nhan-che-do {
-  color: var(--chu-phu);
-  font-size: 0.95rem;
-  transition: color 0.4s ease;
-}
-
-.tong-gat {
+.cong-gat {
   position: relative;
-  display: inline-block;
-  width: 56px;
-  height: 30px;
-}
-
-.tong-gat input {
-  position: absolute;
-  opacity: 0;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  cursor: pointer;
-  z-index: 2;
-}
-
-.gat {
-  position: absolute;
-  inset: 0;
-  background-color: #c3cad6;
+  width: 64px;
+  height: 32px;
+  border: none;
   border-radius: 999px;
-  transition: background-color 0.35s ease;
+  background-color: var(--vien);
+  cursor: pointer;
+  transition: background 0.3s ease;
 }
 
-.gat::after {
+.cong-gat::after {
   content: "";
   position: absolute;
   top: 3px;
   left: 3px;
-  width: 24px;
-  height: 24px;
+  width: 26px;
+  height: 26px;
   background-color: #ffffff;
   border-radius: 50%;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-  transition: transform 0.35s ease;
+  transition: transform 0.3s ease;
 }
 
-.tong-gat input:checked + .gat {
-  background-color: var(--xanh);
+body.toi .cong-gat {
+  background-color: var(--nhan);
 }
 
-.tong-gat input:checked + .gat::after {
-  transform: translateX(26px);
+body.toi .cong-gat::after {
+  transform: translateX(32px);
 }
 
 .noi-dung {
@@ -118,22 +93,20 @@ body {
 .the {
   background-color: var(--the);
   border: 1px solid var(--vien);
-  border-radius: 12px;
-  padding: 22px;
-  transition: background-color 0.4s ease, border-color 0.4s ease, color 0.4s ease;
+  border-radius: 10px;
+  padding: 18px 20px;
+  transition: background 0.3s ease, border-color 0.3s ease;
 }
 
 .the h2 {
-  color: var(--xanh);
+  color: var(--nhan);
   font-size: 1.2rem;
   margin-bottom: 10px;
-  transition: color 0.4s ease;
+  transition: color 0.3s ease;
 }
 
 .the p {
-  color: var(--chu-phu);
   line-height: 1.6;
-  transition: color 0.4s ease;
 }
 
 .the code {
@@ -142,28 +115,24 @@ body {
   border-radius: 4px;
   padding: 1px 6px;
   font-size: 0.9em;
-  transition: background-color 0.4s ease, border-color 0.4s ease;
+  transition: background 0.3s ease, border-color 0.3s ease;
 }
 
-.chan-trang {
-  margin-top: 28px;
+.trang-thai {
+  margin-top: 24px;
   text-align: center;
-  color: var(--chu-phu);
-  font-size: 0.9rem;
-  transition: color 0.4s ease;
+  font-size: 0.95rem;
+  opacity: 0.75;
+  transition: color 0.3s ease;
 }
 
 @media (max-width: 640px) {
-  .thanh-tren {
+  .thanh-dau {
     flex-direction: column;
     align-items: flex-start;
   }
 
-  .thanh-tren h1 {
+  .thanh-dau h1 {
     font-size: 1.3rem;
-  }
-
-  .the {
-    padding: 16px;
   }
 }
