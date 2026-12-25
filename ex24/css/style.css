@@ -18,6 +18,10 @@ body {
   background-color: var(--nen);
   color: var(--chu);
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
   padding: 34px 16px 40px;
 }
 
@@ -39,6 +43,7 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
+  width: 100%;
   max-width: 1020px;
   margin: 0 auto;
   align-items: stretch;
@@ -151,13 +156,6 @@ body {
   padding: 4px 14px;
   border-radius: 999px;
   white-space: nowrap;
-}
-
-.chan-trang {
-  margin-top: 34px;
-  text-align: center;
-  color: var(--chu-phu);
-  font-size: 0.9rem;
 }
 
 @media (max-width: 960px) {

@@ -23,9 +23,18 @@ ex24/
 - Gói nổi bật `.plan.hot`: viền `#4f46e5`, `transform: translateY(-10px)`, đổ bóng `rgba(79, 70, 229, 0.22)` và nhãn "Phổ biến nhất".
 - Trạng thái `:hover`, `:active`, `:focus-visible` cho nút CTA; responsive 1 cột dưới 960px; `prefers-reduced-motion`; dark mode nằm cuối CSS.
 
-## Cách chạy
+## Cài đặt & Chạy
 
-Mở `index.html` bằng trình duyệt để xem bảng giá; thu nhỏ cửa sổ dưới 960px để xem bố cục 1 cột.
+```bash
+cd ex24
+python -m http.server 8000
+```
+
+Rồi mở http://localhost:8000 trên trình duyệt để xem bảng giá; thu nhỏ cửa sổ dưới 960px để xem bố cục 1 cột.
+
+## Giao diện
+
+![Giao diện Bài 24 – Bảng giá khoá học 3 gói](images/preview.png)
 
 ## Tác giả / Liên hệ
 
