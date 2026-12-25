@@ -30,9 +30,18 @@ ex23/
 - Hỗ trợ bàn phím qua `tabindex="0"` + `.o-anh:focus-visible img`.
 - Responsive 2 cột dưới 960px, 1 cột dưới 560px; dark mode nằm cuối CSS.
 
-## Cách chạy
+## Cài đặt & Chạy
 
-Mở `index.html` bằng trình duyệt, rê chuột lên từng ảnh để xem hiệu ứng phóng to.
+```bash
+cd ex23
+python -m http.server 8000
+```
+
+Rồi mở http://localhost:8000 trên trình duyệt, rê chuột lên từng ảnh để xem hiệu ứng phóng to.
+
+## Giao diện
+
+![Giao diện Bài 23 – Thư viện ảnh nghệ thuật Hover Zoom](images/preview.png)
 
 ## Tác giả / Liên hệ
 
