@@ -1,9 +1,9 @@
 :root {
-  --nen-trang: #faf5ec;
-  --mat-trang: #ffffff;
-  --vang-dong: #c9a227;
-  --cam: #e07b00;
+  --nen-trang: #fdf6ec;
   --chu: #333333;
+  --tieu-de: #c9a227;
+  --vien-noi-dung: #e07b00;
+  --nhan-do: #c62828;
 }
 
 * {
@@ -12,85 +12,83 @@
 
 body {
   margin: 0;
-  padding: 24px;
+  padding: 32px 16px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
   background-color: var(--nen-trang);
-  font-family: system-ui, sans-serif;
+  font-family: system-ui, "Segoe UI", sans-serif;
   color: var(--chu);
 }
 
 .trang {
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 28px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.bai-viet {
+  width: 880px;
+  max-width: 100%;
   display: grid;
   grid-template-columns: 300px 1fr;
   gap: 28px;
-  background-color: var(--mat-trang);
-  border-radius: 12px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
-.cot-trai img {
+.anh-bai-viet {
+  margin: 0;
+}
+
+.bai-viet img {
   width: 100%;
   height: auto;
   display: block;
   border-radius: 8px;
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-.cot-phai h1 {
-  margin: 0 0 18px;
-  font-size: 28px;
-  color: var(--vang-dong);
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
-}
-
-.khung-noi-dung {
-  padding: 18px 20px;
-  border: 2px dashed #e07b00;
+.noi-dung {
+  border: 2px dashed var(--vien-noi-dung);
   border-radius: 8px;
+  padding: 20px;
 }
 
-.khung-noi-dung p {
+.noi-dung h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  color: var(--tieu-de);
+  text-shadow: 1px 1px 0 #ffffff, 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.noi-dung p {
   margin: 0 0 14px;
   line-height: 1.7;
   text-align: justify;
 }
 
-.khung-noi-dung p:last-child {
+.noi-dung p:last-child {
   margin-bottom: 0;
 }
 
-.chan-trang {
-  max-width: 860px;
-  margin: 24px auto 8px;
-  text-align: center;
-  font-size: 0.9rem;
-  color: color-mix(in srgb, var(--chu) 60%, transparent);
+.nhan-do {
+  color: var(--nhan-do);
+  font-weight: 700;
 }
 
 @media (max-width: 700px) {
-  .trang {
+  .bai-viet {
     grid-template-columns: 1fr;
-  }
-
-  .cot-trai img {
-    max-width: 300px;
   }
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --nen-trang: #1c1917;
-    --mat-trang: #292524;
     --chu: #e7e5e4;
   }
 
-  .trang {
-    box-shadow: none;
-  }
-
-  .cot-trai img {
-    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+  .noi-dung {
+    background-color: #292524;
   }
 }
