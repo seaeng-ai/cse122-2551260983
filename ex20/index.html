@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Thử nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter và Transform">
+  <meta name="description" content="Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter và SVG Filter">
   <title>Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,16 +16,16 @@
   </svg>
 
   <header>
-    <h1>Ứng dụng thử nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter và Transform</h1>
+    <h1>Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</h1>
   </header>
 
   <main>
-    <section class="khung-anh">
-      <img id="anh-hoa" src="images/hoahong.jpg" width="1800" height="1671" alt="Bông hồng đang nở trong phòng thí nghiệm hiệu ứng">
-      <p class="dac-biet">Special For You</p>
+    <section class="khung-anh" aria-label="Khung ảnh thử nghiệm hiệu ứng">
+      <img id="anh-hoa" src="images/hoahong.gif" alt="Bông hoa hồng trong khung thử nghiệm hiệu ứng" width="800" height="743" loading="lazy" decoding="async">
+      <p class="dac-biet" aria-hidden="true">Special For You</p>
     </section>
 
-    <section class="thanh-nut" aria-label="Thanh điều khiển hiệu ứng">
+    <section class="thanh-nut" aria-label="Thanh điều khiển 13 hiệu ứng">
       <button type="button" class="nut-chieu dang-bat" id="nut-gray">Gray</button>
       <button type="button" class="nut-chieu" id="nut-xray">Xray</button>
       <button type="button" class="nut-chieu" id="nut-invert">Invert</button>
@@ -41,10 +41,6 @@
       <button type="button" class="nut-chieu" id="nut-alpha">Alpha</button>
     </section>
   </main>
-
-  <footer>
-    <p>Chim Canh Cut - 0868.600.513</p>
-  </footer>
 
   <script src="js/script.js" defer></script>
 </body>

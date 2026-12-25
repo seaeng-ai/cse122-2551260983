@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Trang web thử nghiệm 13 hiệu ứng ảnh sử dụng CSS3 Filter, CSS Transform và bộ lọc SVG. Nút đang bật sáng màu xanh, ảnh chuyển hiệu ứng mượt bằng `transition`.
+Trang web thử nghiệm 13 hiệu ứng ảnh sử dụng CSS3 Filter, CSS Transform và bộ lọc SVG. Nút đang bật sáng màu xanh `#0d6efd`, ảnh chuyển hiệu ứng mượt bằng `transition`. Mặc định nút Gray được chọn, ảnh hiển thị dưới dạng xám (`grayscale(1)`).
 
 ## Cấu trúc
 
@@ -14,7 +14,7 @@ ex20/
 ├── js/
 │   └── script.js
 └── images/
-    ├── hoahong.jpg
+    ├── hoahong.gif
     └── preview.png
 ```
 
@@ -23,25 +23,35 @@ ex20/
 | Nút | Kỹ thuật |
 |---|---|
 | Gray | `filter: grayscale(1)` |
-| Xray | `grayscale + invert + contrast` |
+| Xray | `filter: invert(1) grayscale(1)` |
 | Invert | `filter: invert(1)` |
 | FlipH / FlipV | `transform: scaleX(-1)` / `scaleY(-1)` |
-| Glow | `brightness + drop-shadow` |
-| Shadow / BoldShadow | `box-shadow` |
-| DropShadow | `filter: drop-shadow()` |
-| Blur | `filter: blur(6px)` |
-| Wave | Bộ lọc SVG `feTurbulence + feDisplacementMap` tạo gợn sóng |
-| Mask | `mask` dạng radial-gradient |
+| Glow | `filter: drop-shadow(0 0 14px #ffd700)` |
+| Shadow | `filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.5))` |
+| BoldShadow | `filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.8))` |
+| DropShadow | `filter: drop-shadow(12px 12px 16px rgba(0, 0, 0, 0.4))` |
+| Blur | `filter: blur(3px)` |
+| Wave | Bộ lọc SVG `feTurbulence + feDisplacementMap` kết hợp `skewX(6deg)` |
+| Mask | `filter: contrast(1.8) brightness(0.85)` |
 | Alpha | `opacity: 0.4` |
 
-Chữ "Special For You" dùng `background: linear-gradient` kết hợp `background-clip: text` để tạo màu vàng ánh kim.
+Chữ "Special For You" dùng `background: linear-gradient` kết hợp `background-clip: text` để tạo màu vàng ánh kim, in nghiêng.
 
-## Cách chạy
+## Cài đặt & Chạy
 
-Mở `index.html` bằng trình duyệt, bấm từng nút trên thanh điều khiển để xem ảnh đổi hiệu ứng.
+```bash
+cd ex20
+python -m http.server 8000
+```
+
+Mở trình duyệt tại `http://localhost:8000`, bấm từng nút trên thanh điều khiển để xem ảnh đổi hiệu ứng.
 
 ## Tác giả / Liên hệ
 
 - Họ tên: Nguyễn Đắc Hải Anh
 - MSSV: 2551260983
 - Email: 2551260983@e.tlu.edu.vn
+
+## Giao diện
+
+![Giao diện bài 20](images/preview.png)

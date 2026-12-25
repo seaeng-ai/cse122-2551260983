@@ -93,13 +93,6 @@ main {
   color: #ffffff;
 }
 
-footer {
-  margin-top: 30px;
-  text-align: center;
-  color: #6b7280;
-  font-size: 0.9rem;
-}
-
 @media (max-width: 640px) {
   header h1 {
     font-size: 1.2rem;
@@ -119,9 +112,5 @@ footer {
   :root {
     --nen: #12181d;
     --chu: #e8eef2;
-  }
-
-  footer {
-    color: #9aa7b1;
   }
 }
